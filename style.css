@@ -1,0 +1,223 @@
+/* --- Modern Western Theme --- */
+body {
+  margin: 0;
+  font-family: 'Lora', serif;
+  background-color: #f8f4ef;
+  color: #2b2b2b;
+  line-height: 1.6;
+}
+
+/* Navigation */
+nav {
+  background-color: #4a2c2a;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  padding: 1rem;
+  font-family: 'Cinzel Decorative', cursive;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  color: #e6c7a1;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffffff;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.4)), url('wildwest-background.jpg') center/cover no-repeat;
+  text-align: center;
+  padding: 5rem 2rem;
+  color: #fff;
+}
+
+.hero h1 {
+  font-family: 'Cinzel Decorative', cursive;
+  font-size: 3rem;
+}
+
+.hero h2 {
+  margin-top: 0.5rem;
+  font-weight: 400;
+}
+
+/* Main Container */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Profiles */
+.profiles {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin: 2rem 0;
+}
+
+.profile img {
+  height: 280px;
+  border-radius: 12px;
+  border: 3px solid #8b3e2f;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.profile img:hover {
+  transform: scale(1.05);
+}
+
+/* Rules */
+.rules {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  margin: 3rem 0;
+}
+
+.rules h1 {
+  text-align: center;
+  color: #4a2c2a;
+  font-family: 'Cinzel Decorative', cursive;
+}
+
+.rules ul {
+  list-style: none;
+  padding: 0;
+}
+
+.rules li {
+  margin: 1rem 0;
+  font-size: 1.1rem;
+}
+
+/* Discord */
+.discord {
+  text-align: center;
+  margin: 3rem 0;
+}
+
+.btn-discord {
+  display: inline-block;
+  background: #5865F2;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn-discord:hover {
+  background: #3b48c5;
+}
+
+/* Gallery */
+.gallery {
+  text-align: center;
+  margin: 3rem 0;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+  border: 3px solid #8b3e2f;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Events */
+.events {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  margin: 3rem 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Music */
+.music {
+  text-align: center;
+  margin: 3rem 0;
+}
+
+/* Bio Section */
+.bio-box {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  max-width: 800px;
+  margin: 20px auto;
+}
+
+.bio-photo {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.bio-text h2 {
+  font-family: 'Cinzel Decorative', cursive;
+  color: #4a2c2a;
+  margin-bottom: 0.3rem;
+}
+
+.bio-text h4 {
+  color: #8b3e2f;
+  margin-bottom: 1rem;
+}
+
+.bio-text p {
+  color: #444;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #4a2c2a;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+footer .author {
+  font-style: italic;
+  color: #e6c7a1;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .bio-box {
+    flex-direction: column;
+    text-align: center;
+  }
+  .profile img {
+    height: 200px;
+  }
+}
